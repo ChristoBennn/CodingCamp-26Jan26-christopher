@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company Profile</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <img src="images/company-logo.jpeg" alt="Company Logo" class="navbar-pic">
+                <div class="logo" style="
+                height: 15px;
+                width: 30px;"></div>
+                <div class="logo">Halcyon Dynamics</div>
+            </div>
+            <!-- Mobile menu toggle (hidden on desktop) -->
+            <button class="menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Our Profile</a></li>
+                <li><a href="#message">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+
+    <!-- Home -->
+    <section id="home" class="section home">
+        <div class="home-content">
+            <h1>Hi <span id="username"></span>, Welcome to Our Website</h1>
+            <p>We provide integrated technology solutions across multiple sectors.</p>
+        </div>
+    </section>
+    <hr>
+
+    <!-- Our Profile -->
+    <section id="profile" class="section profile">
+        <h2>Our Profile</h2>
+
+        <h3>About The Company</h3>
+        <div class="about-company">
+            <p>Halcyon Dynamics is a diversified technology company specializing in the development, integration, and
+                deployment of advanced systems.</p>
+            <p>The company operates across multiple sectors, delivering technology solutions for residential,
+                industrial, and government applications. Our approach emphasizes operational reliability, system
+                efficiency, and long-term performance under real-world conditions.</p>
+            <p>Through disciplined engineering and structured processes, Halcyon Dynamics supports essential systems
+                while maintaining compliance with applicable standards and regulatory requirements.</p>
+        </div>
+
+        <h3>Vision</h3>
+        <p>
+            To be a trusted global technology partner by delivering reliable systems that support stability,
+            efficiency, and long-term operational continuity.
+        </p>
+
+        <h3>Mission</h3>
+        <ul>
+            <li>To design and deliver technology solutions that operate reliably in complex environments.</li>
+            <li>To support critical systems through responsible engineering and disciplined innovation.</li>
+            <li>To maintain high standards of compliance, security, and operational integrity across all sectors.</li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Headquarters Location -->
+    <section class="hq">
+        <h2>Our Headquarters</h2>
+
+        <div class="hq-list">
+            <div class="hq-item">
+                <div class="circle">
+                    <img src="images/jakarta.jpeg" alt="Jakarta">
+                </div>
+                <p>Jakarta</p>
+            </div>
+            <div class="hq-item">
+                <div class="circle">
+                    <img src="images/san francisco.jpeg" alt="San Francisco">
+                </div>
+                <p>San Francisco</p>
+            </div>
+            <div class="hq-item">
+                <div class="circle">
+                    <img src="images/berlin.jpeg" alt="Berlin">
+                </div>
+                <p>Berlin</p>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- Message Us -->
+    <section id="message" class="section message">
+        <h2>Message Us</h2>
+
+        <div class="message-body">
+            <form id="messageForm" novalidate>
+                <div class="form-row">
+                    <label for="name" class="form-label">Name:</label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="Write your name" required
+                        aria-required="true">
+                </div>
+
+                <div class="form-row">
+                    <label for="dob" class="form-label">Date of birth:</label>
+                    <input type="date" id="dob" name="dob" class="form-input" required aria-required="true">
+                </div>
+
+                <div class="form-row">
+                    <label for="email" class="form-label">Email:</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email"
+                        required aria-required="true">
+                </div>
+
+                <div class="form-row">
+                    <label for="messageText" class="form-label">Message:</label>
+                    <textarea id="messageText" name="message" class="form-textarea" placeholder="Write your message"
+                        required aria-required="true"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </div>
+            </form>
+
+            <aside class="result-panel">
+                <div class="result" id="result" role="status" aria-live="polite">
+                    <p class="placeholder">Your submitted message will appear here after you press <strong>Send
+                            Message</strong>.</p>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Halcyon Dynamics</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
